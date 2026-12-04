@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="20" viewBox="0 0 900 20" role="presentation">
+<defs><linearGradient id="p" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c084fc" stop-opacity="0"/><stop offset="0.5" stop-color="#f0abfc"/><stop offset="1" stop-color="#5eead4" stop-opacity="0"/></linearGradient></defs>
+<line x1="0" y1="10" x2="900" y2="10" stroke="#3b2a6b" stroke-width="1.5"/>
+<rect x="-220" y="8.5" width="220" height="3" rx="1.5" fill="url(#p)"><animate attributeName="x" values="-220;900" dur="4.5s" repeatCount="indefinite"/></rect>
+<rect x="443" y="3" width="14" height="14" rx="3" fill="#0b0818" stroke="#c084fc" stroke-width="1.5" transform="rotate(45 450 10)"><animateTransform attributeName="transform" type="rotate" values="45 450 10;135 450 10;45 450 10" dur="6s" repeatCount="indefinite"/></rect>
+</svg>
