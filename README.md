@@ -34,7 +34,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Bhavadharani-7/form-builder">
-        <img src="./assets/form-builder.svg" alt="Form Builder"/>
+        <img src="./form-builder.svg" alt="Form Builder"/>
       </a>
       <h3>Dynamic Form Builder</h3>
       <p>Create forms with text, dropdown, date, file and table fields, backed by Supabase.</p>
@@ -43,7 +43,7 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Bhavadharani-7/interview-prep">
-        <img src="./assets/interview-prep.svg" alt="Interview Prep App"/>
+        <img src="./interview-prep.svg" alt="Interview Prep App"/>
       </a>
       <h3>Interview Prep App</h3>
       <p>Daily streaks, Q&amp;A ratings, reminders and a study plan to stay consistent.</p>
