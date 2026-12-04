@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Segoe UI,Arial,sans-serif">
+<rect width="1280" height="720" fill="#0f172a"/>
+<rect x="0" y="0" width="1280" height="64" fill="#111c33"/>
+<circle cx="36" cy="32" r="10" fill="#1677ff"/><text x="60" y="39" fill="#e2e8f0" font-size="22" font-weight="600">Form Builder</text>
+<rect x="1100" y="16" width="140" height="34" rx="6" fill="#1677ff"/><text x="1136" y="39" fill="#fff" font-size="16">Publish</text>
+<rect x="32" y="96" width="260" height="592" rx="12" fill="#111c33"/>
+<text x="56" y="136" fill="#94a3b8" font-size="16">FIELD TYPES</text>
+<g fill="#1e293b"><rect x="56" y="156" width="212" height="44" rx="8"/><rect x="56" y="212" width="212" height="44" rx="8"/><rect x="56" y="268" width="212" height="44" rx="8"/><rect x="56" y="324" width="212" height="44" rx="8"/><rect x="56" y="380" width="212" height="44" rx="8"/></g>
+<g fill="#e2e8f0" font-size="17"><text x="76" y="184">Text input</text><text x="76" y="240">Dropdown</text><text x="76" y="296">Date picker</text><text x="76" y="352">File upload</text><text x="76" y="408">Table / Grid</text></g>
+<rect x="324" y="96" width="560" height="592" rx="12" fill="#111c33"/>
+<text x="352" y="140" fill="#f8fafc" font-size="26" font-weight="600">Employee Request Form</text>
+<g font-size="15" fill="#94a3b8"><text x="352" y="186">Full name</text><text x="352" y="276">Department</text><text x="352" y="366">Required by</text><text x="352" y="456">Attachment</text></g>
+<g fill="#1e293b" stroke="#334155"><rect x="352" y="198" width="504" height="48" rx="8"/><rect x="352" y="288" width="504" height="48" rx="8"/><rect x="352" y="378" width="240" height="48" rx="8"/><rect x="352" y="468" width="504" height="64" rx="8" stroke-dasharray="6 6"/></g>
+<text x="372" y="229" fill="#64748b" font-size="16">Enter name</text><text x="372" y="319" fill="#64748b" font-size="16">Select department</text><text x="372" y="409" fill="#64748b" font-size="16">DD / MM / YYYY</text><text x="540" y="506" fill="#64748b" font-size="16">Drop file here</text>
+<rect x="352" y="580" width="140" height="48" rx="8" fill="#1677ff"/><text x="396" y="611" fill="#fff" font-size="17">Submit</text>
+<rect x="916" y="96" width="332" height="592" rx="12" fill="#111c33"/>
+<text x="940" y="136" fill="#94a3b8" font-size="16">RESPONSES (Supabase)</text>
+<g fill="#1e293b"><rect x="940" y="156" width="284" height="56" rx="8"/><rect x="940" y="224" width="284" height="56" rx="8"/><rect x="940" y="292" width="284" height="56" rx="8"/></g>
+<g fill="#3ecf8e"><circle cx="964" cy="184" r="6"/><circle cx="964" cy="252" r="6"/><circle cx="964" cy="320" r="6"/></g>
+<g fill="#e2e8f0" font-size="16"><text x="984" y="190">Response #128</text><text x="984" y="258">Response #127</text><text x="984" y="326">Response #126</text></g>
+</svg>
