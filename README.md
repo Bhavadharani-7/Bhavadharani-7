@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Bhavadharani, Frontend Software Engineer" width="100%" />
+<img src="banner.svg" alt="Bhavadharani, Frontend Software Engineer" width="100%" />
 
 <br/>
 
@@ -10,54 +10,30 @@
 
 </div>
 
----
+<img src="divider.svg" width="100%" alt="" />
 
-## `whoami`
+## `<Bhava />`
 
-```ts
-const bhava = {
-  role: "Frontend Software Engineer",
-  company: "Flyer's Soft",
-  base: "Chennai, India",
-  stack: ["React", "TypeScript", "Supabase"],
-  builds: "fast, clean, data-driven web apps",
-  alsoDoes: ["full-stack features", "database-level debugging"],
-  contact: () => "bhavadharani705@gmail.com",
-} as const;
+```tsx
+<Engineer
+  name="Bhavadharani"
+  role="Frontend Software Engineer"
+  company="Flyer's Soft"
+  location="Chennai, India"
+  stack={["React", "TypeScript", "Supabase"]}
+  builds="fast, clean, data-driven web apps"
+  onBug={() => debugDatabaseLevelIssues()}
+  onDesign={() => shipItWith("Tailwind", "Ant Design")}
+/>
 ```
 
----
+<img src="divider.svg" width="100%" alt="" />
 
 ## Stack
 
-<table>
-  <tr>
-    <td><b>Interfaces</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/React-1a1033?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/Next.js-1a1033?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/TypeScript-1a1033?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-1a1033?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
-      <img src="https://img.shields.io/badge/Ant_Design-1a1033?style=flat-square&logo=antdesign&logoColor=1677FF" alt="Ant Design" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>State &amp; data</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Zustand-1a1033?style=flat-square&logoColor=white" alt="Zustand" />
-      <img src="https://img.shields.io/badge/Supabase-1a1033?style=flat-square&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Workflow</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Git-1a1033?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
-      <img src="https://img.shields.io/badge/Vercel-1a1033?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-    </td>
-  </tr>
-</table>
+<img src="stack-orbit.svg" width="100%" alt="Tech stack in orbit: React, TypeScript, Next.js, Tailwind CSS, Ant Design, Zustand, Supabase, Git, Vercel" />
 
----
+<img src="divider.svg" width="100%" alt="" />
 
 ## Featured projects
 
@@ -82,7 +58,7 @@ const bhava = {
 
 **More:** [portfolio](https://github.com/Bhavadharani-7/bhavadharani-portfolio) · [MovieTicketBookingApp](https://github.com/Bhavadharani-7/MovieTicketBookingApp) · [ToDo](https://github.com/Bhavadharani-7/ToDo) · [Authentication](https://github.com/Bhavadharani-7/Authentication)
 
----
+<img src="divider.svg" width="100%" alt="" />
 
 ## `git log --graph`
 
@@ -97,7 +73,7 @@ const bhava = {
             DMI College of Engineering, Anna University  (2017 - 2021)
 ```
 
----
+<img src="divider.svg" width="100%" alt="" />
 
 ## Contribution snake
 
@@ -108,8 +84,6 @@ const bhava = {
   <img alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/Bhavadharani-7/Bhavadharani-7/output/github-snake.svg" />
 </picture>
 </div>
-
----
 
 <div align="center">
 
